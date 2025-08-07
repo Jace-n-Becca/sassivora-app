@@ -1,0 +1,50 @@
+[PROJECT ROOT]
+├── /app
+│   ├── components/
+│   │   └── CharWhispers.js
+│   │   └── DragonMood.js
+│   │   └── WingstonScroll.js
+│   ├── styles/
+│   │   └── main.css
+│   └── App.js
+├── /public
+│   └── index.html
+├── package.json
+└── README.md# Char’s Whispers App
+
+## Setup
+
+1. Clone this repo.
+2. Run `npm install` to install dependencies.
+3. Run `npm start` to launch the app locally.
+
+## Features
+
+- Dragon moods with mood-reactive scales.
+- Char’s witty whispers and spells.
+- Wingston Churchill delivering scrolls with sass.
+
+## Notes
+
+- Mood state changes trigger scale color and animation updates.
+- Components styled with CSS modules.
+- This is an early build; expect sass and snark.
+
+---
+
+**CharWhispers.js**  
+```js
+import React from 'react';
+
+const whispers = [
+  "Mortal problems. How….<yawns dramatically>...quaint.",
+  "If my mouth doesn’t say it, my face definitely will.",
+  "I’m rolling my third eye.",
+  "To be or not to be…..bothered. That is the question.",
+  "Those that do not believe in dragons–are often eaten by them."
+];
+
+export default function CharWhispers() {
+  const randomIndex = Math.floor(Math.random() * whispers.length);
+  return <div className="char-whispers">{whispers[randomIndex]}</div>;
+}
